@@ -1,1 +1,1 @@
-Welcome to the sc3 wiki!
+This wiki contains some notes about development decisions.
