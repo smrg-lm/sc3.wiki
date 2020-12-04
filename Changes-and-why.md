@@ -63,5 +63,5 @@ The method queryTree now is dump_tree and query_tree belong to Group objects.
 PmonoArtic
 ----------
 
-Pmono and PmonoArtic were joint. No Pmono has an 'articulate' parameter that
+Pmono and PmonoArtic were joint. Now Pmono has an 'articulate' parameter that
 changes the behavior to PmonoArtic.
