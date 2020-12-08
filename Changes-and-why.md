@@ -67,8 +67,9 @@ Pmono and PmonoArtic were joint. Now Pmono has an 'articulate' parameter that
 changes the behavior to PmonoArtic.
 
 
-Channels and frames
--------------------
+Channels and frames arguments order
+-----------------------------------
+
 - Define channels before frames, is related to file format.
 - Use channels/frames when the variable *define* the number of channels/frames.
 - Use num_channels/num_frames when the variable refers to a quantity of existing channels/frames.
