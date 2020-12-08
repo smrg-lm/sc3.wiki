@@ -72,5 +72,7 @@ Channels and frames arguments order
 
 - Define channels before frames, is related to file format.
 - Use channels/frames when the variable *define* the number of channels/frames.
+
 As a rule it would be that channels go before frames and first except if the method explicitly does some operation over another parameter, in this case that parameter should be first. It happens that as osc command sometimes channles (num_channels) is a vararg and because of that go at the end, but is not consistent as user interface.
+
 TODO CHECK: Use num_channels/num_frames when the variable refers to a quantity of existing channels/frames.
