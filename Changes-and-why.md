@@ -73,4 +73,7 @@ Channels and frames arguments order
 - Define channels before frames, is related to other classes and ugens.
 - Use channels/frames when the variable *define* the number of channels/frames.
 
-As a rule it would be that channels go before frames and first except if the method explicitly does some operation over another parameter, in this case that parameter should be first. It happens that as osc command sometimes channels (num_channels) is a vararg and because of that go at the end, but is not consistent as user interface.
+As a rule it would be that channels go before frames and first except if the
+method explicitly does some operation over another parameter, in this case that
+parameter should be first. I believe this makes the global interface more
+intuitive.
