@@ -78,7 +78,7 @@ method explicitly does some operation over another parameter, in this case that
 parameter should be first. I believe this makes the global interface more
 intuitive.
 
-Server abstractions *_msg methods were removed
+Server abstractions' *_msg methods were removed
 ----------------------------------------------
 
 In commit 3b9a7bad39e2d646e56868ae222df5dbc116c336
