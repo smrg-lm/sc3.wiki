@@ -77,3 +77,27 @@ As a rule it would be that channels go before frames and first except if the
 method explicitly does some operation over another parameter, in this case that
 parameter should be first. I believe this makes the global interface more
 intuitive.
+
+Server abstractions *_msg methods were removed
+----------------------------------------------
+
+In commit 3b9a7bad39e2d646e56868ae222df5dbc116c336
+
+Because:
+- *_msg methods change the state of the objects without sending the change.
+- Server objects need the state of a particular server (allocators).
+- The same functionality can be achieved with BundleNetAddr, for example:
+
+```python
+from sc3.all import *
+
+def get_msgs(func):
+    '''Return the list of OSC messages generated when ``func`` is evaluated.'''
+    with BundleNetAddr(s, send=False) as bna:
+        func()
+        return bna.get_bundle()[1:]
+
+get_msgs(lambda: Buffer())
+```
+
+It still changes the state of the evaluated objects but is explicit.
