@@ -67,17 +67,6 @@ Pmono and PmonoArtic were joint. Now Pmono has an 'articulate' parameter that
 changes the behavior to PmonoArtic.
 
 
-Channels and frames arguments order
------------------------------------
-
-- Define channels before frames, is related to other classes and ugens.
-- Use channels/frames when the variable *define* the number of channels/frames.
-
-As a rule it would be that channels go before frames and first except if the
-method explicitly does some operation over another parameter, in this case that
-parameter should be first. I believe this makes the global interface more
-intuitive.
-
 Server abstractions' *_msg methods were removed
 ----------------------------------------------
 
